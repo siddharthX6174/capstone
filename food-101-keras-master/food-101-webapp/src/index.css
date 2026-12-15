@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --bg: #fdf8f4;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-muted: #f4f5f8;
+  --border: #e3e7f0;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --accent: #d9482b;
+  --accent-hover: #be381d;
+  --accent-soft: #fff0eb;
+  --success: #15803d;
+  --success-soft: #ecfdf3;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(at 12% 8%, rgba(251, 146, 60, 0.16) 0px, transparent 48%),
+    radial-gradient(at 88% 12%, rgba(99, 102, 241, 0.12) 0px, transparent 45%),
+    radial-gradient(at 50% 95%, rgba(244, 63, 94, 0.08) 0px, transparent 50%),
+    linear-gradient(160deg, #fff9f4 0%, #f8fafc 52%, #f1f5f9 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
